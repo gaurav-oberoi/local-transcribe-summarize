@@ -1,0 +1,9 @@
+[project]
+name = "local-transcribe-summarize"
+version = "1.0.0"
+description = "Audio -> transcript (faster-whisper) -> summary (local LLM)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
